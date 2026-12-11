@@ -105,6 +105,6 @@ Mean-variance optimization assumes past returns, volatility, and correlations wi
 
 *Team project with three classmates · BFIN 423 Financial Management Cases*
 
-[Personal Finance Health Checker](https://github.com/thule3002/personal-finance-health-checker) · [Spokane Housing Market Analysis](https://github.com/thule3002/spokane-housing-market-analysis) · [Costco WACC](https://github.com/thule3002/costco-wacc-analysis) · [Back to my GitHub](https://github.com/thule3002)
+[Personal Finance Health Checker](https://github.com/thule3002/personal-finance-health-checker) · [Spokane Housing Market Analysis](https://github.com/thule3002/spokane-housing-market-analysis) · [Costco WACC](https://github.com/thule3002/costco-wacc-analysis) · [Coffee Shop Customer Analysis](https://github.com/thule3002/coffee-shop-customer-analysis) · [Charles Book Club](https://github.com/thule3002/charles-book-club-classification) · [Back to my GitHub](https://github.com/thule3002)
 
 </div>
