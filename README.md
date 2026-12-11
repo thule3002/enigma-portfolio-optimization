@@ -9,7 +9,7 @@
 ![Portfolio Theory](https://img.shields.io/badge/Portfolio%20Theory-F9E6AC?style=for-the-badge)
 ![Risk Metrics](https://img.shields.io/badge/Risk%20Metrics-FADADD?style=for-the-badge)
 
-**Gonzaga University · Spring 2025 · Team project**
+**Gonzaga University**
 
 [📊 See the results](#-a-look-at-the-results) · [📗 Excel model](Enigma-Portfolio-Model.xlsx) · [🎤 Client slides](Enigma-Presentation.pptx) · [📂 Monthly returns](data/monthly_returns.csv) · [🌐 Case study](https://vuanhthule.com/project-enigma-portfolio.html)
 
